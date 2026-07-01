@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descubre el significado de El Hierofante en el tarot: tradición, compromiso, aprendizaje, consejo y valores personales.">
+  <title>El Hierofante en tarot: tradición, consejo y compromiso</title>
+
+  <style>
+    :root {
+      --bg: #f6f1e7;
+      --paper: #fffdf8;
+      --ink: #25201a;
+      --muted: #6c6257;
+      --accent: #7b5532;
+      --accent-soft: #ead8bf;
+      --line: #e4d8c8;
+      --shadow: 0 18px 50px rgba(62, 43, 25, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background:
+        radial-gradient(circle at top left, rgba(234, 216, 191, 0.75), transparent 34%),
+        linear-gradient(135deg, #f6f1e7 0%, #ede2d1 100%);
+      color: var(--ink);
+      line-height: 1.75;
+    }
+
+    .container {
+      width: min(920px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    header {
+      padding: 72px 0 46px;
+      text-align: center;
+    }
+
+    .tag {
+      display: inline-block;
+      margin-bottom: 18px;
+      padding: 7px 14px;
+      border: 1px solid var(--accent-soft);
+      border-radius: 999px;
+      color: var(--accent);
+      background: rgba(255, 253, 248, 0.65);
+      font-size: 0.78rem;
+      font-weight: bold;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 760px;
+      margin: 0 auto 18px;
+      font-size: clamp(2.3rem, 6vw, 4.7rem);
+      line-height: 1.05;
+      letter-spacing: -0.045em;
+    }
+
+    .intro {
+      max-width: 680px;
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: 1.15rem;
+    }
+
+    article {
+      margin-bottom: 70px;
+      padding: clamp(28px, 6vw, 64px);
+      background: var(--paper);
+      border: 1px solid rgba(228, 216, 200, 0.9);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .dropcap::first-letter {
+      float: left;
+      margin: 8px 10px 0 0;
+      color: var(--accent);
+      font-size: 4.7rem;
+      font-weight: bold;
+      line-height: 0.8;
+    }
+
+    h2 {
+      margin-top: 52px;
+      margin-bottom: 16px;
+      color: var(--accent);
+      font-size: clamp(1.5rem, 3vw, 2.1rem);
+      line-height: 1.2;
+    }
+
+    p {
+      margin: 0 0 20px;
+      font-size: 1.08rem;
+    }
+
+    a {
+      color: var(--accent);
+      font-weight: bold;
+      text-decoration-color: rgba(123, 85, 50, 0.38);
+      text-underline-offset: 4px;
+    }
+
+    a:hover {
+      text-decoration-color: var(--accent);
+    }
+
+    .highlight {
+      margin: 34px 0;
+      padding: 26px 28px;
+      border-left: 5px solid var(--accent);
+      border-radius: 12px;
+      background: #f8eee0;
+    }
+
+    .highlight strong {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--accent);
+      font-size: 1.1rem;
+    }
+
+    ul {
+      margin: 0 0 24px;
+      padding-left: 24px;
+    }
+
+    li {
+      margin-bottom: 10px;
+      font-size: 1.05rem;
+    }
+
+    .closing {
+      margin-top: 42px;
+      padding-top: 30px;
+      border-top: 1px solid var(--line);
+      font-size: 1.12rem;
+    }
+
+    footer {
+      padding: 0 0 44px;
+      color: var(--muted);
+      text-align: center;
+      font-size: 0.92rem;
+    }
+
+    @media (max-width: 620px) {
+      header {
+        padding-top: 48px;
+      }
+
+      article {
+        border-radius: 18px;
+      }
+
+      p,
+      li {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="container">
+    <span class="tag">Arcanos Mayores · Tarot</span>
+    <h1>El Hierofante en tarot: tradición, consejo y compromiso</h1>
+    <p class="intro">
+      Una carta vinculada con la experiencia, los valores compartidos y la necesidad
+      de encontrar una guía antes de tomar decisiones importantes.
+    </p>
+  </header>
+
+  <main class="container">
+    <article>
+      <p class="dropcap">
+        El Hierofante es una de las cartas más reconocibles de los arcanos mayores.
+        Suele aparecer en lecturas relacionadas con el aprendizaje, la tradición,
+        los compromisos, la figura de un mentor y las decisiones que requieren
+        madurez o una base sólida.
+      </p>
+
+      <p>
+        A diferencia de cartas más impulsivas, El Hierofante no habla de actuar sin
+        pensar. Su energía invita a observar las normas, la experiencia acumulada y
+        los consejos de personas que pueden aportar una visión más amplia de una situación.
+      </p>
+
+      <div class="highlight">
+        <strong>Idea central de El Hierofante</strong>
+        Esta carta recuerda que no todo debe resolverse en solitario. En determinados
+        momentos, escuchar, aprender o apoyarse en una estructura puede ser la mejor forma de avanzar.
+      </div>
+
+      <h2>Significado general de El Hierofante</h2>
+
+      <p>
+        El Hierofante se relaciona con la enseñanza, los valores, la ética y la
+        transmisión de conocimientos. Puede representar a una persona sabia, una figura
+        de autoridad, un profesor, un consejero o alguien con experiencia en un ámbito
+        concreto de la vida.
+      </p>
+
+      <p>
+        También puede hablar de instituciones, acuerdos, tradiciones familiares,
+        compromisos formales o decisiones que necesitan seguir un proceso definido.
+        No siempre implica rigidez: muchas veces señala que la estabilidad se construye
+        a través de la constancia y del respeto por lo que ya se ha aprendido.
+      </p>
+
+      <p>
+        Para conocer una interpretación más completa de sus símbolos, puedes consultar
+        el <a href="https://tarotvidentes.com/blog/significado-el-hierofante/" target="_blank" rel="noopener noreferrer">significado de El Hierofante</a>
+        y profundizar en sus matices según el contexto de cada tirada.
+      </p>
+
+      <h2>El Hierofante en el amor</h2>
+
+      <p>
+        En una lectura sentimental, esta carta suele relacionarse con vínculos estables,
+        relaciones que buscan formalizarse o la necesidad de construir una conexión sobre
+        valores compartidos.
+      </p>
+
+      <p>
+        Puede aparecer cuando una pareja está valorando dar un paso importante:
+        convivir, comprometerse, resolver un conflicto desde la madurez o definir
+        claramente qué espera cada persona de la relación.
+      </p>
+
+      <p>
+        Para quienes están solteros, El Hierofante puede indicar que no es momento de
+        buscar algo superficial. Su mensaje puede estar orientado a conocer a alguien
+        con objetivos similares, valores compatibles y una visión más seria del vínculo.
+      </p>
+
+      <h2>El Hierofante en trabajo y estudios</h2>
+
+      <p>
+        En el ámbito laboral, esta carta suele ser favorable cuando se habla de formación,
+        aprendizaje, asesoramiento o crecimiento profesional dentro de una estructura.
+      </p>
+
+      <p>
+        Puede señalar la llegada de un mentor, una persona que ofrece orientación o un
+        entorno donde es posible adquirir conocimientos útiles para el futuro. También
+        puede aparecer cuando conviene actuar con responsabilidad, respetar procesos o
+        consolidar una posición antes de intentar un cambio importante.
+      </p>
+
+      <ul>
+        <li>Aprender una habilidad nueva antes de dar el siguiente paso.</li>
+        <li>Escuchar el consejo de alguien con experiencia.</li>
+        <li>Tomar decisiones profesionales con una visión a largo plazo.</li>
+        <li>Buscar estabilidad antes de asumir riesgos innecesarios.</li>
+        <li>Revisar contratos, condiciones o compromisos con atención.</li>
+      </ul>
+
+      <h2>Cuando aparece como consejo</h2>
+
+      <p>
+        Cuando El Hierofante aparece como carta de consejo, suele recomendar prudencia,
+        paciencia y apertura al aprendizaje. Puede ser una señal para no precipitarse y
+        para buscar información antes de actuar.
+      </p>
+
+      <p>
+        También invita a preguntarse si las decisiones actuales están alineadas con los
+        propios valores. A veces el problema no está en la falta de opciones, sino en que
+        una elección no encaja con lo que realmente importa.
+      </p>
+
+      <div class="highlight">
+        <strong>Preguntas que puede plantear esta carta</strong>
+        ¿Qué puedo aprender antes de decidir? ¿Necesito el consejo de alguien?
+        ¿Estoy respetando mis valores? ¿Busco estabilidad o estoy actuando desde la prisa?
+      </div>
+
+      <h2>El lado más exigente de El Hierofante</h2>
+
+      <p>
+        Como todas las cartas del tarot, El Hierofante también tiene una parte más
+        desafiante. Puede aparecer cuando una persona se está dejando llevar demasiado
+        por lo que otros esperan de ella, por reglas que ya no le representan o por el
+        miedo a salir de lo conocido.
+      </p>
+
+      <p>
+        En esos casos, la carta no necesariamente aconseja obedecer sin cuestionar.
+        Puede invitar a revisar qué normas siguen siendo útiles y cuáles necesitan
+        adaptarse a una etapa personal diferente.
+      </p>
+
+      <p class="closing">
+        El Hierofante representa conocimiento, compromiso y guía. Su presencia en una
+        tirada puede recordar que crecer no siempre significa ir más rápido, sino aprender
+        a tomar decisiones con más claridad, experiencia y coherencia.
+      </p>
+    </article>
+  </main>
+
+  <footer class="container">
+    <p>Artículo informativo sobre tarot y simbología de los arcanos mayores.</p>
+  </footer>
+</body>
+</html>
